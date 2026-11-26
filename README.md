@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Stillframe photo gallery
 
 Stillframe is a responsive React photo gallery with a PHP 8 JSON API and a MySQL database. The interface borrows the calm, image-first feel of a modern Photos app and includes account registration/sign-in, private photo uploads, favorites, search, and albums.
@@ -82,3 +83,6 @@ The production frontend is written to `dist`. Deploy the frontend and PHP API be
 | GET | `/media/{file}` | Read an owned uploaded photo |
 
 All state-changing requests require the `X-CSRF-Token` returned by `/api/me` (or by registration/sign-in). Uploaded files are stored outside the public web root under `backend/storage`; do not expose that folder directly from your web server.
+=======
+# PHOTO_GALLERY_APPLICATIONS
+>>>>>>> 6e01a1bdf1b1a862ef3e6cbc6ab99f960f0e90e8
